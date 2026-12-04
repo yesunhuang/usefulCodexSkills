@@ -9,6 +9,8 @@ This skill **sets up or joins the repository-side coordination workflow**. Watch
 
 Use the project's current instructions as the source of truth. Never copy permissions, role assignments, URLs, session identifiers or infrastructure assumptions from another project. The packaged templates are **generic starting points, not an existing project's live registry**.
 
+For an independent Gemini/Antigravity CLI collaborator, use the sibling [codex-use-gemini](../codex-use-gemini/SKILL.md) for native model, permissions, identity and enrollment checks; keep this skill's repository coordination procedure.
+
 ## Select the correct path
 
 | Situation | Action |
