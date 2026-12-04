@@ -1,0 +1,8 @@
+{
+  "mainBranch": "main",
+  "prefix": "path/to/self_contained_manuscript",
+  "remote": "overleaf",
+  "remoteBranch": "main",
+  "actionStateBranch": "overleaf-sync-state",
+  "actionStateFile": ".overleaf-sync-state"
+}

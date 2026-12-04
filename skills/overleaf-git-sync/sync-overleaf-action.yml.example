@@ -1,0 +1,239 @@
+name: Sync manuscript with Overleaf
+
+# EDIT THESE TWO VALUES to match overleaf-sync.json.
+# Runtime settings are loaded from overleaf-sync.json after checkout, but
+# GitHub requires branch/path filters to be literal YAML values here.
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "path/to/self_contained_manuscript/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: overleaf-sync
+  cancel-in-progress: false
+
+env:
+  CONFIG: overleaf-sync.json
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Load sync configuration
+        run: |
+          set -euo pipefail
+
+          MAIN_BRANCH="$(jq -r '.mainBranch' "$CONFIG")"
+          PREFIX="$(jq -r '.prefix' "$CONFIG")"
+          OVERLEAF_BRANCH="$(jq -r '.remoteBranch' "$CONFIG")"
+          STATE_BRANCH="$(jq -r '.actionStateBranch // "overleaf-sync-state"' "$CONFIG")"
+          STATE_FILE="$(jq -r '.actionStateFile // ".overleaf-sync-state"' "$CONFIG")"
+
+          for value in "$MAIN_BRANCH" "$PREFIX" "$OVERLEAF_BRANCH" "$STATE_BRANCH" "$STATE_FILE"; do
+            if [ -z "$value" ] || [ "$value" = "null" ]; then
+              echo "::error::Invalid or incomplete $CONFIG"
+              exit 1
+            fi
+          done
+
+          if [ "$GITHUB_REF_NAME" != "$MAIN_BRANCH" ]; then
+            echo "::error::Run this workflow on '$MAIN_BRANCH', not '$GITHUB_REF_NAME'."
+            exit 1
+          fi
+
+          echo "MAIN_BRANCH=$MAIN_BRANCH" >> "$GITHUB_ENV"
+          echo "PREFIX=$PREFIX" >> "$GITHUB_ENV"
+          echo "OVERLEAF_BRANCH=$OVERLEAF_BRANCH" >> "$GITHUB_ENV"
+          echo "STATE_BRANCH=$STATE_BRANCH" >> "$GITHUB_ENV"
+          echo "STATE_FILE=$STATE_FILE" >> "$GITHUB_ENV"
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "Overleaf Sync Action"
+          git config user.email "actions@github.com"
+
+      - name: Prepare Overleaf authentication helper
+        run: |
+          cat > "$RUNNER_TEMP/overleaf-askpass.sh" <<'EOF_ASKPASS'
+          #!/usr/bin/env bash
+          case "$1" in
+            *Username*) printf '%s\n' 'git' ;;
+            *Password*) printf '%s\n' "$OVERLEAF_GIT_TOKEN" ;;
+            *) printf '\n' ;;
+          esac
+          EOF_ASKPASS
+          chmod 700 "$RUNNER_TEMP/overleaf-askpass.sh"
+
+      - name: Fetch sync state and Overleaf
+        env:
+          OVERLEAF_GIT_URL: ${{ secrets.OVERLEAF_GIT_URL }}
+          OVERLEAF_GIT_TOKEN: ${{ secrets.OVERLEAF_GIT_TOKEN }}
+          GIT_ASKPASS: ${{ runner.temp }}/overleaf-askpass.sh
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          set -euo pipefail
+
+          git fetch origin "$STATE_BRANCH:refs/remotes/origin/$STATE_BRANCH"
+          STATE_SHA="$(git show "refs/remotes/origin/$STATE_BRANCH:$STATE_FILE" | tr -d '[:space:]')"
+
+          if [[ ! "$STATE_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Invalid Overleaf sync state: '$STATE_SHA'"
+            exit 1
+          fi
+
+          git remote remove overleaf 2>/dev/null || true
+          git remote add overleaf "$OVERLEAF_GIT_URL"
+          git fetch --no-tags overleaf "$OVERLEAF_BRANCH"
+          REMOTE_SHA="$(git rev-parse "refs/remotes/overleaf/$OVERLEAF_BRANCH")"
+
+          echo "Recorded Overleaf state: ${STATE_SHA:0:12}"
+          echo "Current Overleaf head:   ${REMOTE_SHA:0:12}"
+
+          if [ "$STATE_SHA" != "$REMOTE_SHA" ]; then
+            if ! git merge-base --is-ancestor "$STATE_SHA" "$REMOTE_SHA"; then
+              echo "::error::Overleaf history is not a fast-forward from the last imported state. Refusing to guess or rewrite history."
+              exit 1
+            fi
+            echo "OVERLEAF_CHANGED=true" >> "$GITHUB_ENV"
+          else
+            echo "OVERLEAF_CHANGED=false" >> "$GITHUB_ENV"
+          fi
+
+          echo "STATE_SHA=$STATE_SHA" >> "$GITHUB_ENV"
+          echo "REMOTE_SHA=$REMOTE_SHA" >> "$GITHUB_ENV"
+
+      - name: Import Overleaf changes into GitHub main
+        if: env.OVERLEAF_CHANGED == 'true'
+        run: |
+          set -euo pipefail
+
+          MAIN_TREE="$(git rev-parse "HEAD:$PREFIX")"
+          REMOTE_TREE="$(git rev-parse "${REMOTE_SHA}^{tree}")"
+
+          # This handles the common case where a local/manual sync already
+          # incorporated the same Overleaf tree before this Action ran.
+          if [ "$MAIN_TREE" = "$REMOTE_TREE" ]; then
+            echo "GitHub already contains the current Overleaf project tree."
+            exit 0
+          fi
+
+          PATCH_PATH="$RUNNER_TEMP/overleaf-to-github.patch"
+          git diff --binary --full-index --output="$PATCH_PATH" \
+            "$STATE_SHA" "$REMOTE_SHA" -- .
+
+          if [ ! -s "$PATCH_PATH" ]; then
+            echo "Overleaf history advanced without changing the project tree."
+            exit 0
+          fi
+
+          echo "Importing Overleaf changes into $PREFIX..."
+          if ! git apply --3way --index --directory="$PREFIX" "$PATCH_PATH"; then
+            echo "::error::A real GitHub/Overleaf edit conflict occurred. Nothing has been force-pushed. Resolve with the local sync helper and run the workflow again."
+            exit 1
+          fi
+
+          if git diff --cached --quiet; then
+            echo "The Overleaf changes are already represented in GitHub."
+            exit 0
+          fi
+
+          SHORT_REMOTE="${REMOTE_SHA:0:7}"
+          git commit -m "Sync Overleaf changes ($SHORT_REMOTE)"
+
+          # If GitHub main changed concurrently, this normal push fails rather
+          # than overwriting the newer branch.
+          git push origin "HEAD:$MAIN_BRANCH"
+          echo "Imported Overleaf changes into GitHub $MAIN_BRANCH."
+
+      - name: Ensure this job still represents current GitHub main
+        run: |
+          set -euo pipefail
+
+          git fetch origin "$MAIN_BRANCH"
+          CURRENT_MAIN="$(git rev-parse "refs/remotes/origin/$MAIN_BRANCH")"
+          CURRENT_HEAD="$(git rev-parse HEAD)"
+
+          if [ "$CURRENT_MAIN" != "$CURRENT_HEAD" ]; then
+            echo "::error::GitHub $MAIN_BRANCH advanced while this sync job was running. Refusing to push a stale manuscript to Overleaf."
+            exit 1
+          fi
+
+      - name: Export merged manuscript and push to Overleaf
+        env:
+          OVERLEAF_GIT_TOKEN: ${{ secrets.OVERLEAF_GIT_TOKEN }}
+          GIT_ASKPASS: ${{ runner.temp }}/overleaf-askpass.sh
+          GIT_TERMINAL_PROMPT: "0"
+        run: |
+          set -euo pipefail
+
+          MERGED_MAIN_SHA="$(git rev-parse HEAD)"
+          MAIN_SHORT="${MERGED_MAIN_SHA:0:7}"
+
+          WT="$RUNNER_TEMP/overleaf-wt"
+          rm -rf "$WT"
+          git worktree add --detach --quiet "$WT" "$REMOTE_SHA"
+
+          cleanup() {
+            git worktree remove --force "$WT" >/dev/null 2>&1 || true
+          }
+          trap cleanup EXIT
+
+          git -C "$WT" read-tree --reset -u "$MERGED_MAIN_SHA:$PREFIX"
+          git -C "$WT" add -A
+
+          if git -C "$WT" diff --cached --quiet; then
+            echo "Overleaf already contains the merged manuscript files."
+            echo "SYNCED_OVERLEAF_SHA=$REMOTE_SHA" >> "$GITHUB_ENV"
+            exit 0
+          fi
+
+          git -C "$WT" commit -m "Sync manuscript from $MAIN_BRANCH ($MAIN_SHORT)"
+          SYNCED_SHA="$(git -C "$WT" rev-parse HEAD)"
+
+          # Fast-forward only. If Overleaf changed after the initial fetch,
+          # the push is rejected naturally.
+          git -C "$WT" push overleaf "HEAD:$OVERLEAF_BRANCH"
+          echo "SYNCED_OVERLEAF_SHA=$SYNCED_SHA" >> "$GITHUB_ENV"
+
+      - name: Record successfully incorporated Overleaf head
+        run: |
+          set -euo pipefail
+
+          if [[ ! "$SYNCED_OVERLEAF_SHA" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "::error::Invalid final Overleaf sync state: '$SYNCED_OVERLEAF_SHA'"
+            exit 1
+          fi
+
+          STATE_WT="$RUNNER_TEMP/overleaf-state-wt"
+          rm -rf "$STATE_WT"
+          git fetch origin "$STATE_BRANCH:refs/remotes/origin/$STATE_BRANCH"
+          git worktree add --detach --quiet "$STATE_WT" "refs/remotes/origin/$STATE_BRANCH"
+
+          cleanup_state() {
+            git worktree remove --force "$STATE_WT" >/dev/null 2>&1 || true
+          }
+          trap cleanup_state EXIT
+
+          printf '%s\n' "$SYNCED_OVERLEAF_SHA" > "$STATE_WT/$STATE_FILE"
+          git -C "$STATE_WT" add "$STATE_FILE"
+
+          if git -C "$STATE_WT" diff --cached --quiet; then
+            echo "Sync state already records the incorporated Overleaf head."
+            exit 0
+          fi
+
+          git -C "$STATE_WT" commit -m "Update Overleaf sync state"
+          git -C "$STATE_WT" push origin "HEAD:$STATE_BRANCH"
+          echo "Recorded incorporated Overleaf head ${SYNCED_OVERLEAF_SHA:0:12}."
