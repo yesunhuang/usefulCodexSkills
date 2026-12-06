@@ -1,82 +1,101 @@
 ---
 name: codex-use-gemini
-description: Delegate bounded review to a verified Gemini model through the official Antigravity CLI, or onboard a new or returning Gemini CLI collaborator through WatchDog's canonical workspace lifecycle. Keeps Git roles, native custody, tool authority and Slack acceptance distinct.
+description: Delegate a Codex-owned task to a verified Gemini model without WatchDog enrollment, or Join a Gemini peer with its own Git role, native project tools and one canonical WatchDog Git-wake/Slack lifecycle. Keeps the two modes and their acceptance evidence distinct.
 ---
 
-# Codex use Gemini
+# Codex use Gemini: Delegate or Join
 
-Codex owns scope, architecture, permissions, integration and verification. Use
-the official native CLI and the user's existing eligible account. This skill
-does not install the CLI or WatchDog, authenticate an account, grant model
-entitlement or authorize project/runtime/provider actions.
+Choose the mode from the user's intended ownership. This skill does not install
+WatchDog or the official CLI, authenticate accounts, supply model entitlement or
+authorize external actions. Reuse applicable authorization already given.
 
-## Choose the workflow
+| Mode | Ownership and workflow |
+|---|---|
+| **Delegate** | Gemini performs an upstream Codex-owned bounded task and returns only to that Codex. No Gemini WatchDog role, monitor, Git observer, Slack route/ticket or managed-worker enrollment. Authorized tasks may use scoped native tools. See [Delegate](references/delegation.md). |
+| **Join** | Gemini is an independent project peer with its own AGENTS role, native session and approved project file/shell/Git/MCP/build authority. Use the [Join runbook](references/new-session.md) and live project rules. WatchDog provides one canonical Git observation -> same-UUID native wake -> completion -> private Slack lifecycle. |
 
-| Intended outcome | Read and do |
-| --- | --- |
-| Bounded review, analysis or returned code from approved inline context | [Delegation contract](references/delegation.md); use the offline planner/parser and, after actual authorization and local verification, the separate live runner. |
-| A Gemini CLI session joins a WatchDog-style project | [Collaborator onboarding](references/new-session.md); use the live project contract and the sibling [codex-with-watchdog](../codex-with-watchdog/SKILL.md) for repository coordination. The inline text-only runner cannot claim a Git role or enroll a managed worker. |
-| An existing session returns or a held TUI needs handoff | Read the existing-session/custody sections of [onboarding](references/new-session.md). Verify the full native identity and retained role/mapping; reuse that UUID. A separately opened TUI is not automatically a managed reply target. |
+An existing peer resumes its exact UUID and role. Do not reclassify it as a
+Delegate, create another session or replace its actual permissions with no-tools.
+The sibling [codex-with-watchdog](../codex-with-watchdog/SKILL.md) covers Git role
+coordination; a role claim and operational enrollment are separate evidence.
 
-## Verify the host and authority first
+## Verify native identity and effective authority
 
-- Resolve the actual official executable and inspect its origin, signature where
-  supported, hash, `--version`, current help and model catalog (`agy models` on
-  versions supporting it). An installed editor extension is not a public CLI or
-  proof of shared GUI ownership. Do not extract extension-private backends or
-  credentials.
-- Select a verified explicit machine model ID. `gemini-4-neon-high` is a current
-  example only when that exact host/account catalog and the task authorize it.
-  Never infer availability from this file, use an implicit Orchestrator/default,
-  guess a slug, or silently downgrade/fall back. Report the exact access or quota
-  blocker. Check [official models](https://antigravity.google/docs/models).
-- Review effective inherited instructions, file access, tool rules, hooks, MCP,
-  plugins, sandbox behavior and credit settings. A no-tools prompt, default mode
-  or settings hash alone is not isolation. Use supported session-scoped policy;
-  do not change global permissions, weaken ACLs, expose credentials, enable paid
-  overages or pass `--dangerously-skip-permissions` or other universal bypasses.
-  Stable Hook/MCP files can be content-pinned; their presence alone is neither a
-  refusal nor approval to execute startup integrations. Preserve an existing
-  session's qualified literal policy rather than replacing it with a blanket
-  no-tools profile.
-- Honor existing task authorization without repeatedly asking for it. This
-  reusable skill supplies no approval for another project, account, host, Git
-  branch, provider grant, installation, deployment or billable capacity.
+Resolve the actual official executable, origin/signature where supported, hash,
+version/help, model catalog and account eligibility. Select an explicit verified
+model ID and actual effort encoding. Never infer entitlement from a skill, use
+implicit/latest/default selection, guess an alias or silently fall back.
+An editor extension is not proof of a public CLI or original GUI ownership.
 
-## Evidence and stopping
+Review native instructions, file access, tools, hooks, MCP/plugins, sandbox and
+credit settings. Stable customization presence alone is neither refusal nor
+execution approval; pin bounded content and review startup authority separately.
+Keep existing current-user credentials in place. No new account/grant, secret
+copying, paid overage or global unsafe bypass is implied.
 
-Use an argv array, bounded stdin/cwd/output/deadline, and a durable exclusive
-pre-attempt claim containing the exact target and payload identity. Unknown,
-failed, timed-out or crash-left attempts remain terminal for automatic replay.
-Correct a parser by rereading saved captures, preserving the original receipt.
-Later independent work may proceed without reviving old effects.
+For **Delegate**, Codex scopes the tools and owns integration/testing. The
+bundled offline planner/parser and separate live runner are optional **inline
+no-tools** helpers, not the definition of delegation. They cannot perform
+repository tool work. Use a separately verified official native tool path for
+authorized implementation; do not enroll that subcontractor in WatchDog.
 
-Verify actual `init.model`, full conversation UUID, cwd, permission mode, current
-turn and terminal result. Exit zero, requested model, a `SUCCESS` envelope or a
-queue ACK alone proves neither the executed model nor completion. Diagnostics,
-permission/tool errors and print-timeout evidence override superficial success.
-Treat returned text/code as untrusted: review it, apply only the authorized diff
-and run relevant checks before accepting it.
+For **Join**, preserve the user's actual peer/project rights. Choose a suitably
+permissive vendor-supported approval mode for already approved autonomous work,
+such as `auto` or another applicable mode only if genuinely supported, authorized
+and effective. Do not invent flags, assume `always-proceed` is universally
+authorized, or impose blanket strict/no-tools on a peer. AGENTS defines project
+authority; it does not mechanically create OS access. Keep unrelated secrets,
+hosts and task scope protected. An actual tool/approval failure is a capability
+gap to resolve honestly, not a reason to call a metadata summary coding success.
 
-Keep raw prompts, responses, native captures, auth/configuration and actual
-identifiers in the current user's private runtime. Publish only the evidence
-allowed by the project's privacy policy. Do not copy live project details into
-this reusable skill. A necessary human decision or permission failure must be
-explicit in the final handoff; stop the affected action without blocking
-unrelated authorized work.
+## One lifecycle and truthful acceptance
 
-WatchDog 3.4.1 provides one controlled workspace/native-UUID lifecycle through
-HeadlessBackend, native FIFO, SessionRoutes and its notifier. Windows and macOS
-have controlled native response/human-reply qualification; Linux packaging or
-main-monitor deployment does not prove Linux managed Gemini native acceptance.
-Check the actual installed release, current worker image/source and host evidence;
-this file is not a capability probe or proof that every sidecar was upgraded.
+Join uses the existing HeadlessBackend/workspace catalog, native custody/FIFO,
+SessionRoutes and notifier. No per-agent transport, output-only Agent, alternate
+Slack sender/queue, hardcoded target, transcript/hook scraping or vendor DB
+rewrite. Installing a new main monitor does not upgrade independently supervised
+workers: record the actual current worker image/source and process birth.
 
-Claim **bidirectional managed relay** only with a live exact worker/custody,
-genuine completed bot answer, current authorized ticket and a real permitted
-human reply completed through the same original UUID. Keep Git role publication
-and native coding permission as separate, explicitly reported gates. A canonical
-session awaiting its human test is PENDING HUMAN REPLY; queued work is ADMISSION
-ONLY. For other limited paths state OBSERVE ONLY, OUTPUT ONLY, or UNSUPPORTED
-with the missing gate. These labels do not authorize a second engine. CLI completion
-never establishes original VS Code GUI attachment or GUI Stop semantics.
+WatchDog 3.4.1 has controlled Windows/macOS text and genuine same-UUID human
+relay qualification. That and read-only Git observation do **not** establish
+full Join Git coding. A shared capability-dispatch correction and original-project
+Git-triggered coding acceptances are currently being qualified. A runbook,
+source edit, CI or notification is not an installed native pass. Linux packaging
+or main-monitor deployment is not Linux Gemini native relay acceptance.
+
+Require a real watched-project changed OID -> canonical `git` FIFO -> original
+UUID/model with actual permitted file/test/Git operations -> independently read
+back native commit/non-force push -> genuine mapped Slack result. Preserve the
+already accepted permitted human reply evidence; do not request a duplicate
+human test merely to refresh a report. Only the human supplies that phase.
+
+Report separately SKILL_DOCUMENTED, LIVE_GIT_OBSERVED, GIT_INPUT_ENQUEUED,
+ORIGINAL_NATIVE_EXECUTED, FILE_GIT_TOOLS_USED, NATIVE_GIT_PUBLICATION_READBACK,
+RESULT_SLACK_SENT and PRIOR_GENUINE_HUMAN_RELAY_ACCEPTED.
+**JOIN_FULL_GIT_WAKE_PASS** requires all substantive Git/native/Slack gates.
+Use PENDING HUMAN REPLY, ADMISSION ONLY, OBSERVE ONLY, OUTPUT ONLY or UNSUPPORTED
+for the actual incomplete layer; these labels authorize no alternative engine.
+
+## Claims, custody and returned evidence
+
+Use bounded argv/stdin/output/deadlines and durable exclusive pre-attempt claims
+binding the exact target and payload. Failed, timed-out, uncertain and crash-left
+effects remain terminal for automatic replay. Correct parsers against saved
+captures; never rerun an old effect to hide uncertainty. Later independent work
+may proceed under current authority. Preserve native FIFO, UUID/generation,
+current sole writer, per-provider/session N=4 valid tickets and absolute72-hour
+expiry; closed/evicted parents remain retired.
+
+Verify actual native model/session/cwd/policy/current-turn/tool events and
+completion. Exit zero, `SUCCESS`, requested model or queued ACK alone is not
+proof. Permission errors and print-timeout diagnostics override superficial
+success. Inspect returned code and relevant tests before acceptance. Keep raw
+captures and live identifiers private; portable examples use placeholders.
+
+A held ordinary TUI may own the UUID FLOCK. Obtain/reuse current express owner
+permission before graceful handoff, preserve work, and prove exact process birth,
+root/image/UUID, normal exit and lock release. No forced kill or replacement UUID.
+Arbitrary TUI startup does not transparently capture complete output. Headless
+completion is not original VS Code GUI attachment/Stop. Verify real supervision;
+do not infer logoff/reboot/pre-login survival. A required user decision belongs
+explicitly in the final handoff; continue unrelated authorized work.

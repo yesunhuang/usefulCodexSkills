@@ -1,4 +1,9 @@
-# Bounded delegation and helper contract
+# Delegate: Codex-owned task and optional inline helpers
+
+Delegate work returns only to its upstream Codex, which retains the independent
+monitored identity. Never create a Gemini WatchDog role, monitor, Git observer,
+Slack route/ticket or worker enrollment. Authorized implementation may use
+task-scoped native tools; the helpers below cover only inline no-tools work.
 
 The helpers use Python 3.9+ standard library. `scripts/contract.py` is offline:
 it validates/plans requests and parses an explicitly supplied saved capture.
@@ -30,8 +35,9 @@ editor session. Continuing cannot make an uncertain earlier effect replayable.
 The live runner requires an empty approved cwd outside every Git repository,
 private state outside cwd, reviewed executable/version and current configuration
 snapshot. This is the **inline text-only path**; it deliberately refuses a real
-developer repo. Use the new-session workflow and its separate native tool policy
-for actual repository edits/Git. Session-only strict denials cover file/tool,
+developer repo. For delegated repository work use a verified native tool path
+within the Codex-owned scope, without WatchDog enrollment. Use Join only for an
+actually independent peer. This helper's session-only strict denials cover file/tool,
 network, shell and MCP families; paid-credit use and slash expansion are off.
 Review actual installed-version semantics and inherited customizations first.
 The policy is not an OS containment guarantee for arbitrary vendor code.
