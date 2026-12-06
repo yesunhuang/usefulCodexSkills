@@ -58,9 +58,14 @@ workers: record the actual current worker image/source and process birth.
 
 WatchDog 3.4.1 has controlled Windows/macOS text and genuine same-UUID human
 relay qualification. That and read-only Git observation do **not** establish
-full Join Git coding. A shared capability-dispatch correction and original-project
-Git-triggered coding acceptances are currently being qualified. A runbook,
-source edit, CI or notification is not an installed native pass. Linux packaging
+full Join Git coding. The unreleased 3.4.2 shared-source candidate reached real
+original-peer Git/tool execution on Windows and macOS. The Windows peer really
+published its own scoped checkpoint; the Mac peer's sandboxed fetch failed.
+Both accounts rejected requested `auto`, and both turns ended at the five-minute
+print deadline without a final answer or completed Slack result. Neither is a
+full Join pass. Compatible `accept-edits` profiles are a separate qualification;
+do not relabel the terminal attempts or infer that the repair passed a new test.
+A runbook, source edit, CI or notification is not an installed native pass. Linux packaging
 or main-monitor deployment is not Linux Gemini native relay acceptance.
 
 Require a real watched-project changed OID -> canonical `git` FIFO -> original
@@ -91,6 +96,16 @@ completion. Exit zero, `SUCCESS`, requested model or queued ACK alone is not
 proof. Permission errors and print-timeout diagnostics override superficial
 success. Inspect returned code and relevant tests before acceptance. Keep raw
 captures and live identifiers private; portable examples use placeholders.
+
+Check effective mode diagnostics, not just `--help`. An unavailable `auto`
+warning followed by default-mode execution is a capability mismatch. Within
+standing authority, qualify an account-supported native mode such as
+`accept-edits` with explicit routine command approvals; never silently ignore
+the warning or use a global unsafe override. In a peer's session profile,
+obsolete blanket read/write/command denials override positive project rules;
+review their replacement under actual owner authority while preserving global
+settings and unrelated protections. Approve the initial safe fetch form before
+the trigger: instructions only in the unfetched tip cannot bootstrap permission.
 
 A held ordinary TUI may own the UUID FLOCK. Obtain/reuse current express owner
 permission before graceful handoff, preserve work, and prove exact process birth,

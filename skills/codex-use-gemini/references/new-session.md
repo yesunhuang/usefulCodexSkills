@@ -27,6 +27,14 @@ infer effective OS permission from AGENTS. Existing approved request-review
 policy may be retained if it actually permits the work; repeated native approval
 blocks are an explicit capability gap, not a successful autonomous Join.
 
+Actual accounts can reject `auto` even when installed help lists it. Inspect
+stderr and returned execution before acceptance. Qualify an applicable supported
+mode (`accept-edits` plus approved routine commands, for example) rather than
+silently falling back or changing global permissions. Deny/ask rules take
+precedence over allow rules; a copied blanket no-tools profile cannot become a
+coding peer merely by adding project allow entries. Preserve unrelated rules
+and apply authorized changes in the peer's versioned session profile only.
+
 Stable Hook/MCP files can be bounded and content-pinned; presence alone is not
 refusal. Review startup effects separately from tools used by the model. Do not
 silently disable or delete project integrations. Unknown actual authority stays
@@ -59,9 +67,16 @@ declare a no-tools model fully joined or create a substitute UUID to pass.
 
 The released [canonical guide](https://github.com/yesunhuang/codex-watchdog/blob/main/docs/antigravity-canonical.md)
 describes current commands; check installed help and evidence before use. The
-shared capability-dispatch fix and original-project full Git-wake gates are
-currently being qualified. Source, frozen package, installed host and actual
-native execution are separate statuses, not interchangeable proof.
+unreleased 3.4.2 source candidate includes capability-aware Git dispatch, bounded
+native-tool result parsing and compatible policy successors. Its real original
+Windows peer published a scoped checkpoint; its Mac peer could not complete a
+sandboxed fetch. Both accounts rejected requested auto and both returned partial
+print-timeout output without a completed Slack response. Full Join acceptance
+remains incomplete. Compatible-policy repairs do not establish a new pass.
+Source, frozen package, installed host and actual native execution are separate
+statuses, not interchangeable proof; immutable 3.4.1 has not gained these source
+changes. New-peer native-tool discovery/enrollment must still satisfy the same
+gates; no fresh full coding-onboarding pass is implied by existing-peer evidence.
 
 ## Existing session, policy and held-TUI handoff
 
@@ -115,6 +130,11 @@ Scope it to a tiny Agent-authored progress/status receipt or harmless docs.
 Preserve science, manuscript, Overleaf and result files. Record project URL/branch,
 before OID and unique trigger OID; avoid racing another contributor.
 
+Verify the first fetch command is already covered by effective permissions and
+can update the real Git metadata inside the sandbox or its existing approved
+native route. Do not put the only approved command form in an inaccessible new
+upstream task. Keep the test task short and exclude optional unrelated probes.
+
 The running common observer must recognize that changed OID as actionable and
 enqueue one canonical `git` FIFO item for the original UUID/generation. Verify
 current worker/native FLOCK admission, actual Carbon/Neon model and permitted
@@ -129,6 +149,10 @@ new test UUID, substitute worker, forced reset or concurrent-work overwrite.
 Native denial, divergent state or parser/policy gaps stay explicit incomplete
 layers. Repair the shared reusable mechanism within existing authority, preserving
 old terminal claims, before any later independent authorized effect.
+If the owner authorized exactly one test trigger, a failed attempt consumes it;
+request an additional fresh test explicitly rather than disguising a retry.
+Use each input's immutable native-process receipt for current provenance; an
+older compatibility child projection may intentionally remain historical.
 
 Verify the genuine completed answer in the correct private bot/thread with
 truthful Machine/Workspace/Git repo/Root/Session/Model and real message permalink.
@@ -176,6 +200,9 @@ replay. A later independent task can proceed without reopening old uncertainty.
 | Delegate is offered a WatchDog role/route | Keep it parent-owned; remove that proposed enrollment from the plan. |
 | Join is given strict/no-tools by default | Preserve approved native rights; qualify the common capability adapter. |
 | Tool prompt repeats for routine approved work | Verify supported effective approval mode and scope; report actual denial, no global bypass. |
+| `auto` is listed but account rejects it | Retain the diagnostic; qualify an applicable supported mode, no silent fallback or fake pass. |
+| First fetch cannot write Git metadata | Review the existing sandbox/Git route and initial command forms before another authorized effect. |
+| Native commit exists but final answer timed out | Independently retain the real Git publication; keep completion/Slack gates incomplete and never replay it. |
 | TUI holds the original native lock | Preserve it and arrange expressly authorized graceful handoff. |
 | Root/index/image differs | Stop attach; use verified supported rebind/requalification, no DB/cache rewrite. |
 | Hook/MCP exists | Review bounded content/startup authority; presence alone is not refusal. |
