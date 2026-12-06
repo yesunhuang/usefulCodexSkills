@@ -70,9 +70,14 @@ describes current commands; check installed help and evidence before use. The
 unreleased 3.4.2 source candidate includes capability-aware Git dispatch, bounded
 native-tool result parsing and compatible policy successors. Its real original
 Windows peer published a scoped checkpoint; its Mac peer could not complete a
-sandboxed fetch. Both accounts rejected requested auto and both returned partial
-print-timeout output without a completed Slack response. Full Join acceptance
-remains incomplete. Compatible-policy repairs do not establish a new pass.
+sandboxed fetch. Both initial turns rejected requested auto and returned partial
+print-timeout output without completed Slack responses. A later compatible
+Windows turn completed a Git summary and genuine mapped Slack return, with no
+new publication; the coding retest is still pending. The Mac's one approved
+compatible-mode retest still failed Git metadata access and a read, with no
+publication or final answer; its worker is paused. Full Join acceptance remains
+incomplete. Do not combine separate turns' publication and Slack evidence into
+one passing chain, or treat a compatible-policy repair as native acceptance.
 Source, frozen package, installed host and actual native execution are separate
 statuses, not interchangeable proof; immutable 3.4.1 has not gained these source
 changes. New-peer native-tool discovery/enrollment must still satisfy the same
@@ -201,7 +206,7 @@ replay. A later independent task can proceed without reopening old uncertainty.
 | Join is given strict/no-tools by default | Preserve approved native rights; qualify the common capability adapter. |
 | Tool prompt repeats for routine approved work | Verify supported effective approval mode and scope; report actual denial, no global bypass. |
 | `auto` is listed but account rejects it | Retain the diagnostic; qualify an applicable supported mode, no silent fallback or fake pass. |
-| First fetch cannot write Git metadata | Review the existing sandbox/Git route and initial command forms before another authorized effect. |
+| First fetch cannot write Git metadata | Compare the actual writer root, Git dir/common dir and native working-directory evidence with existing permissions and literal command forms. Static allow selectors alone do not prove a working route. Preserve the terminal claim; a further acceptance attempt needs applicable authorization. |
 | Native commit exists but final answer timed out | Independently retain the real Git publication; keep completion/Slack gates incomplete and never replay it. |
 | TUI holds the original native lock | Preserve it and arrange expressly authorized graceful handoff. |
 | Root/index/image differs | Stop attach; use verified supported rebind/requalification, no DB/cache rewrite. |

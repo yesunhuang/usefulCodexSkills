@@ -61,10 +61,15 @@ relay qualification. That and read-only Git observation do **not** establish
 full Join Git coding. The unreleased 3.4.2 shared-source candidate reached real
 original-peer Git/tool execution on Windows and macOS. The Windows peer really
 published its own scoped checkpoint; the Mac peer's sandboxed fetch failed.
-Both accounts rejected requested `auto`, and both turns ended at the five-minute
-print deadline without a final answer or completed Slack result. Neither is a
-full Join pass. Compatible `accept-edits` profiles are a separate qualification;
-do not relabel the terminal attempts or infer that the repair passed a new test.
+Those initial turns rejected requested `auto` and reached the five-minute print
+deadline without final answers or completed Slack results. Later compatible
+`accept-edits` execution on Windows completed an ordinary Git summary and its
+genuine mapped Slack return, without a new file or publication. Its separately
+approved coding retest remains pending. The Mac peer's one approved retest used
+the compatible mode but still failed Git metadata access and a file read; it
+ended without publication or a completed answer and was safely paused. Neither
+peer has a full Join pass. Keep evidence from distinct turns separate: an older
+publication and a later summary's Slack return cannot form one successful chain.
 A runbook, source edit, CI or notification is not an installed native pass. Linux packaging
 or main-monitor deployment is not Linux Gemini native relay acceptance.
 
