@@ -1,21 +1,22 @@
 ---
 name: codex-use-gemini
-description: Delegate bounded text or code review to an explicitly verified Gemini model through the official Antigravity CLI, or launch a new independent Gemini CLI collaborator in a WatchDog-style project. Keeps native execution, Git role claims and operational enrollment distinct.
+description: Delegate bounded review to a verified Gemini model through the official Antigravity CLI, or onboard a new or returning Gemini CLI collaborator through WatchDog's canonical workspace lifecycle. Keeps Git roles, native custody, tool authority and Slack acceptance distinct.
 ---
 
 # Codex use Gemini
 
 Codex owns scope, architecture, permissions, integration and verification. Use
 the official native CLI and the user's existing eligible account. This skill
-contains no account access, installed CLI, model entitlement or project authority.
+does not install the CLI or WatchDog, authenticate an account, grant model
+entitlement or authorize project/runtime/provider actions.
 
 ## Choose the workflow
 
 | Intended outcome | Read and do |
 | --- | --- |
 | Bounded review, analysis or returned code from approved inline context | [Delegation contract](references/delegation.md); use the offline planner/parser and, after actual authorization and local verification, the separate live runner. |
-| A genuinely new Gemini CLI session joins a project as its own collaborator | [New-session onboarding](references/new-session.md); use the live project contract and the sibling [codex-with-watchdog](../codex-with-watchdog/SKILL.md) for repository coordination. The text-only runner cannot perform this workflow. |
-| An existing session returns | Verify its full native identity and retained role/mapping; resume it. Do not manufacture a new role, session or enrollment. |
+| A Gemini CLI session joins a WatchDog-style project | [Collaborator onboarding](references/new-session.md); use the live project contract and the sibling [codex-with-watchdog](../codex-with-watchdog/SKILL.md) for repository coordination. The inline text-only runner cannot claim a Git role or enroll a managed worker. |
+| An existing session returns or a held TUI needs handoff | Read the existing-session/custody sections of [onboarding](references/new-session.md). Verify the full native identity and retained role/mapping; reuse that UUID. A separately opened TUI is not automatically a managed reply target. |
 
 ## Verify the host and authority first
 
@@ -34,6 +35,10 @@ contains no account access, installed CLI, model entitlement or project authorit
   or settings hash alone is not isolation. Use supported session-scoped policy;
   do not change global permissions, weaken ACLs, expose credentials, enable paid
   overages or pass `--dangerously-skip-permissions` or other universal bypasses.
+  Stable Hook/MCP files can be content-pinned; their presence alone is neither a
+  refusal nor approval to execute startup integrations. Preserve an existing
+  session's qualified literal policy rather than replacing it with a blanket
+  no-tools profile.
 - Honor existing task authorization without repeatedly asking for it. This
   reusable skill supplies no approval for another project, account, host, Git
   branch, provider grant, installation, deployment or billable capacity.
@@ -60,7 +65,18 @@ this reusable skill. A necessary human decision or permission failure must be
 explicit in the final handoff; stop the affected action without blocking
 unrelated authorized work.
 
-Before saying a new collaborator is **managed**, verify its own Git claim,
-separate supported operational binding/native coding acceptance, exact authorized
-route, unique Hello and one benign same-session round trip. Report each pending
-layer honestly. CLI completion is never original VS Code GUI attachment.
+WatchDog 3.4.1 provides one controlled workspace/native-UUID lifecycle through
+HeadlessBackend, native FIFO, SessionRoutes and its notifier. Windows and macOS
+have controlled native response/human-reply qualification; Linux packaging or
+main-monitor deployment does not prove Linux managed Gemini native acceptance.
+Check the actual installed release, current worker image/source and host evidence;
+this file is not a capability probe or proof that every sidecar was upgraded.
+
+Claim **bidirectional managed relay** only with a live exact worker/custody,
+genuine completed bot answer, current authorized ticket and a real permitted
+human reply completed through the same original UUID. Keep Git role publication
+and native coding permission as separate, explicitly reported gates. A canonical
+session awaiting its human test is PENDING HUMAN REPLY; queued work is ADMISSION
+ONLY. For other limited paths state OBSERVE ONLY, OUTPUT ONLY, or UNSUPPORTED
+with the missing gate. These labels do not authorize a second engine. CLI completion
+never establishes original VS Code GUI attachment or GUI Stop semantics.
