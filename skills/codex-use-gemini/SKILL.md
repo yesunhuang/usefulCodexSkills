@@ -19,6 +19,12 @@ Delegate, create another session or replace its actual permissions with no-tools
 The sibling [codex-with-watchdog](../codex-with-watchdog/SKILL.md) covers Git role
 coordination; a role claim and operational enrollment are separate evidence.
 
+An existing coding peer with no WatchDog binding needs the reviewed candidate's
+[zero-turn first-binding path](references/new-session.md#existing-coding-peer-without-a-watchdog-binding),
+where supported. It retains the original native identity and qualified policy;
+legacy Neon enrollment and a strict-text bootstrap are not substitutes. The
+operation remains paused and does not itself prove native or human acceptance.
+
 ## Verify native identity and effective authority
 
 Resolve the actual official executable, origin/signature where supported, hash,

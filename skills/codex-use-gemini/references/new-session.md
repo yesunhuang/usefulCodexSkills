@@ -104,6 +104,47 @@ gates; no fresh full coding-onboarding pass is implied by existing-peer evidence
 
 ## Existing session, policy and held-TUI handoff
 
+### Existing coding peer without a WatchDog binding
+
+An original native conversation can exist before WatchDog knows it. Where the
+reviewed source candidate's help includes `agy-workspace-bind-existing`, use
+that **first-binding** operation with completed host qualification. Do not use
+legacy Neon-only enrollment or a strict-text bootstrap to stand in for a Carbon
+coding peer. This command is absent from frozen 3.4.1.
+
+Require the exact original UUID/root/current OS owner, idle vendor/native FLOCK,
+verified executable/model/effort, preserved literal policy/tools and completed
+profile2/3 qualification/application files. For first binding, the qualification
+predecessor is a real native pre-enrollment snapshot, not a fabricated old
+WatchDog binding. Use a new private control outside the Writer and an already
+authorized private Slack destination/current-user provider profile.
+
+```text
+<python> -I -B -X utf8 <candidate>/tools/codex_watchdog.py --runtime <new-private-control> agy-workspace-bind-existing --workspace <original-writer> --conversation <original-native-uuid> --model <verified-model-id> --effort <verified-effort> --executable <approved-official-cli> --qualification-file <completed-qualification.json> --qualification-sha256 <sha256> --application-file <completed-application.json> --application-sha256 <sha256> --channel <approved-private-channel> --authorization-reference <owner-instruction> --request-id <fresh-binding-operation-uuid> --cli-version <verified-native-version>
+```
+
+The selected model/effort must match qualification. The operation directly
+creates the canonical native-policy binding, catalog entry and empty FIFO, then
+remains paused. It sends no model turn, bootstrap message or Slack notification.
+Identical repetition reads the existing receipt; incomplete/changed/foreign
+state is preserved and refused. The first WatchDog generation is new while the
+original native UUID/role stay unchanged.
+
+Review the paused receipt, then activate with the same candidate's
+`agy-workspace-qualify-existing --activate-control` and supervise its normal
+`agy-workspace-run` worker. On Windows use hidden supervision and private logs.
+The canonical observer binds the stored ready-state SessionRoutes destination;
+there is no alternative sender or queue. Verify the actual saved/live worker
+source/process, exact route, native availability and real Git baseline before
+the coordinator's reserved trigger. Setup creates no reply invitation before
+real native completion.
+
+First-binding tests and a route record are not live onboarding acceptance.
+The host coordinator still proves the real Git/native/publication/Slack chain.
+If no genuine human same-UUID proof exists, leave that gate pending until the
+permitted owner voluntarily replies to the actual completed-result ticket.
+Already-bound sessions continue to use the normal qualified policy successor.
+
 An already open ordinary TUI can hold the original UUID FLOCK and block a second
 native writer. Arbitrary `agy` startup is not automatic transparent completed-
 answer capture; metadata/idle notices contain neither answer text nor a reply
