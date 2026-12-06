@@ -44,6 +44,14 @@ disabled sandbox with `auto`, which enables it implicitly. Existing v1/v2 stay
 unchanged. Restore normal policy through a fresh qualified successor after the
 authorized run. This is conditional support, not a default permission choice.
 
+Tool schemas can differ across OS, version and interface. Use only fields the
+actual native tool declares. Do not copy an optional `BypassSandbox` argument
+from another runtime, or forbid it universally because a different runtime
+rejects it. Keep approved command scope and literal native policy authoritative;
+use the vendor's documented `command`/`unsandboxed` selectors where applicable.
+A failed sandboxed command remains a failed tool even if the model returns a
+final answer. Never remove strict failure checks to obtain Slack completion.
+
 Stable Hook/MCP files can be bounded and content-pinned; presence alone is not
 refusal. Review startup effects separately from tools used by the model. Do not
 silently disable or delete project integrations. Unknown actual authority stays
@@ -80,8 +88,10 @@ unreleased 3.4.2 source candidate includes capability-aware Git dispatch, bounde
 native-tool result parsing, root-explicit Git prompts and compatible policy
 successors, including explicitly reviewed v3 session overrides. Windows has a
 real coding publication/final answer withheld from Slack after executable drift;
-Mac's root-corrected normal trial retained local coding work but failed before
-native publication/completion. Full Join acceptance remains incomplete. See the
+a later normal Windows turn failed at sandboxed Git metadata access. Mac's
+reviewed override trials achieved real native publication/final answers, but
+credential denial or unsupported tool arguments withheld Slack completion.
+Those attempts leave full Join acceptance incomplete. See the
 [current evidence limits](../SKILL.md#one-lifecycle-and-truthful-acceptance).
 Do not combine separate turns' publication and Slack evidence into one passing
 chain, or treat source/compatible-policy repair as native acceptance.
@@ -222,6 +232,7 @@ replay. A later independent task can proceed without reopening old uncertainty.
 | First fetch cannot write Git metadata | Compare the actual writer root, Git dir/common dir and native working-directory evidence with existing permissions and literal command forms. Static allow selectors alone do not prove a working route. Preserve the terminal claim; a further acceptance attempt needs applicable authorization. |
 | Native commit exists but final answer timed out | Independently retain the real Git publication; keep completion/Slack gates incomplete and never replay it. |
 | Native answer returned but executable pin changed | Preserve the terminal withheld receipt. Review actual signature/hash/version and qualify a stable approved per-worker executable before another authorized effect; no substitute Slack post. |
+| One runtime rejects a tool field used by another | Follow the actual declared schema and retain the failed turn. Correct shared guidance without a universal field ban or a relaxed result parser. |
 | TUI holds the original native lock | Preserve it and arrange expressly authorized graceful handoff. |
 | Root/index/image differs | Stop attach; use verified supported rebind/requalification, no DB/cache rewrite. |
 | Hook/MCP exists | Review bounded content/startup authority; presence alone is not refusal. |

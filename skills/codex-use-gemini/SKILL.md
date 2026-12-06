@@ -62,10 +62,12 @@ full Join Git coding. The unreleased 3.4.2 shared-source candidate reached real
 original-peer Git/tool execution on Windows and macOS. A Windows coding turn
 published its own scoped checkpoint and returned a final answer, but executable
 drift withheld its Slack result. An earlier, separate read-only summary had a
-genuine mapped Slack return. The Mac's root-corrected normal trial authored and
-committed a checkpoint locally, but command failures and a timeout prevented
-native publication and a completed answer; later operator preservation is
-separate evidence. Neither peer has a full Join pass. Keep evidence from distinct
+genuine mapped Slack return. A later Windows test stopped at a sandboxed Git
+metadata write denial. Mac trials really published their own checkpoints and
+returned final answers, but sandboxed credential denial in one and unsupported
+tool arguments in another kept their completed Slack results withheld. Later
+operator preservation of a different, partial turn remains separate evidence.
+These attempts do not establish a full Join pass. Keep evidence from distinct
 turns separate; publication and another turn's Slack return cannot form one
 successful chain. Versioned per-session override support in source is not native
 acceptance of that mode or a change to installed 3.4.1.
@@ -118,6 +120,13 @@ host `session_override_reviewed` receipt; earlier v1/v2 paths stay unchanged.
 Keep this within its authorized task/lifetime and restore normal policy through
 a qualified successor. Installing the skill does not grant that override or
 make unsupported installed commands accept it.
+
+Use the actual runtime's declared tool schema. An optional field documented for
+one interface or version may be rejected by another; do not invent fields or
+apply a platform-wide prohibition to a supported field. Session approval mode
+alone does not prove a command runs outside its sandbox. Qualify documented
+`command`/`unsandboxed` rules for the existing approved command scope when needed,
+and verify real exit codes. Preserve strict rejection of failed tool calls.
 
 Keep inventory checks outside a critical native turn, or use the product's
 no-update child environment for them. Qualify a reviewed stable per-worker CLI
