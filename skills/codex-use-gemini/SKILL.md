@@ -58,22 +58,18 @@ workers: record the actual current worker image/source and process birth.
 
 WatchDog 3.4.1 has controlled Windows/macOS text and genuine same-UUID human
 relay qualification. That and read-only Git observation do **not** establish
-full Join Git coding. The unreleased 3.4.2 shared-source candidate reached real
-original-peer Git/tool execution on Windows and macOS. A Windows coding turn
-published its own scoped checkpoint and returned a final answer, but executable
-drift withheld its Slack result. An earlier, separate read-only summary had a
-genuine mapped Slack return. A later Windows test stopped at a sandboxed Git
-metadata write denial. Mac trials really published their own checkpoints and
-returned final answers, but sandboxed credential denial in one and unsupported
-tool arguments in another kept their completed Slack results withheld. A later
-Mac test passed the full original-UUID Git/native/private-Slack chain under an
-expressly reviewed temporary always-proceed, sandbox-disabled profile; normal
-settings were then restored. That pass does not establish normal sandboxed Git
-credential access. Windows full Join acceptance remains incomplete. Operator
-preservation of a different, partial turn remains separate evidence. Keep evidence from distinct
-turns separate; publication and another turn's Slack return cannot form one
-successful chain. Versioned per-session override support in source is not native
-acceptance of that mode or a change to installed 3.4.1.
+full Join Git coding. The unreleased 3.4.2 shared-source candidate now has real
+existing-peer Git/native/private-Slack acceptance on Windows and macOS, each
+through its original UUID/model and canonical FIFO/route. Windows passed under
+qualified profile2 accept-edits/request-review with the terminal sandbox enabled
+and the existing approved Git scope's unsandboxed route. The native peer reported selecting
+its Windows tool's declared BypassSandbox argument before metadata/network Git
+commands; every command completed with exit0. Mac passed under an expressly
+reviewed temporary profile3 always-proceed, sandbox-disabled profile and then
+restored normal settings. Normal sandboxed Mac credential access remains unproved.
+Keep earlier failed/uncertain turns terminal and separate; publication and another
+turn's Slack return cannot form one successful chain. These source-worker passes
+do not change installed 3.4.1 or establish fresh coding-peer onboarding.
 A runbook, source edit, CI or notification is not an installed native pass. Linux packaging
 or main-monitor deployment is not Linux Gemini native relay acceptance.
 
@@ -106,6 +102,10 @@ proof. Permission errors and print-timeout diagnostics override superficial
 success. Inspect returned code and relevant tests before acceptance. Keep raw
 captures and live identifiers private; portable examples use placeholders.
 
+Some vendor tool events project the command line without optional argument
+fields. Distinguish directly captured parameters, the peer's reported execution
+route and actual command/Git results; never fill an omitted field into a receipt.
+
 Check effective mode diagnostics, not just `--help`. An unavailable `auto`
 warning followed by default-mode execution is a capability mismatch. Within
 standing authority, qualify an account-supported native mode such as
@@ -130,6 +130,12 @@ apply a platform-wide prohibition to a supported field. Session approval mode
 alone does not prove a command runs outside its sandbox. Qualify documented
 `command`/`unsandboxed` rules for the existing approved command scope when needed,
 and verify real exit codes. Preserve strict rejection of failed tool calls.
+
+The source candidate's Windows Git guidance applies only to already-qualified
+Git peers with `run_command`. If that runtime declares `BypassSandbox`, select
+the permitted route before a known sandboxed Git metadata/network denial; the
+pinned literal policy still enforces command scope and ask/deny priority.
+Other platforms retain their own tool declarations and execution routes.
 
 Keep inventory checks outside a critical native turn, or use the product's
 no-update child environment for them. Qualify a reviewed stable per-worker CLI

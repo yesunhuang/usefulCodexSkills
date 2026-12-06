@@ -86,15 +86,14 @@ The released [canonical guide](https://github.com/yesunhuang/codex-watchdog/blob
 describes current commands; check installed help and evidence before use. The
 unreleased 3.4.2 source candidate includes capability-aware Git dispatch, bounded
 native-tool result parsing, root-explicit Git prompts and compatible policy
-successors, including explicitly reviewed v3 session overrides. Windows has a
-real coding publication/final answer withheld from Slack after executable drift;
-a later normal Windows turn failed at sandboxed Git metadata access. Mac's
-reviewed override trials initially withheld Slack after credential denial or
-unsupported tool arguments. A later Mac test passed the full original-peer
-Git/native/private-Slack chain under temporary reviewed always-proceed with
-terminal sandbox disabled, then restored normal settings. This qualifies that
-test profile; normal sandboxed credential access and Windows full Join remain
-unproved. See the
+successors, including explicitly reviewed v3 session overrides. Both original
+Windows and Mac peers have now passed real Git/native/private-Slack chains.
+Windows used qualified normal profile2 with sandbox enabled and the approved
+Git scope's unsandboxed route, selecting its declared native BypassSandbox field
+before metadata/network commands. Mac used temporary reviewed always-proceed
+with terminal sandbox disabled and then restored normal settings. This qualifies
+those actual profiles; normal sandboxed Mac credential access remains unproved.
+Earlier failures remain terminal. See the
 [current evidence limits](../SKILL.md#one-lifecycle-and-truthful-acceptance).
 Do not combine separate turns' publication and Slack evidence into one passing
 chain, or treat source/compatible-policy repair as native acceptance.
