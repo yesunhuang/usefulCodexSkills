@@ -35,6 +35,15 @@ precedence over allow rules; a copied blanket no-tools profile cannot become a
 coding peer merely by adding project allow entries. Preserve unrelated rules
 and apply authorized changes in the peer's versioned session profile only.
 
+Where the reviewed source candidate supports native profile v3, a specific owner
+instruction may authorize temporary per-session `always-proceed` and an explicit
+terminal-sandbox boolean. Require matching literal policy, original UUID/root/
+owner/model/executable/configuration pins and the completed host check
+`session_override_reviewed`. Default/accept-edits are supported; do not combine
+disabled sandbox with `auto`, which enables it implicitly. Existing v1/v2 stay
+unchanged. Restore normal policy through a fresh qualified successor after the
+authorized run. This is conditional support, not a default permission choice.
+
 Stable Hook/MCP files can be bounded and content-pinned; presence alone is not
 refusal. Review startup effects separately from tools used by the model. Do not
 silently disable or delete project integrations. Unknown actual authority stays
@@ -68,16 +77,14 @@ declare a no-tools model fully joined or create a substitute UUID to pass.
 The released [canonical guide](https://github.com/yesunhuang/codex-watchdog/blob/main/docs/antigravity-canonical.md)
 describes current commands; check installed help and evidence before use. The
 unreleased 3.4.2 source candidate includes capability-aware Git dispatch, bounded
-native-tool result parsing and compatible policy successors. Its real original
-Windows peer published a scoped checkpoint; its Mac peer could not complete a
-sandboxed fetch. Both initial turns rejected requested auto and returned partial
-print-timeout output without completed Slack responses. A later compatible
-Windows turn completed a Git summary and genuine mapped Slack return, with no
-new publication; the coding retest is still pending. The Mac's one approved
-compatible-mode retest still failed Git metadata access and a read, with no
-publication or final answer; its worker is paused. Full Join acceptance remains
-incomplete. Do not combine separate turns' publication and Slack evidence into
-one passing chain, or treat a compatible-policy repair as native acceptance.
+native-tool result parsing, root-explicit Git prompts and compatible policy
+successors, including explicitly reviewed v3 session overrides. Windows has a
+real coding publication/final answer withheld from Slack after executable drift;
+Mac's root-corrected normal trial retained local coding work but failed before
+native publication/completion. Full Join acceptance remains incomplete. See the
+[current evidence limits](../SKILL.md#one-lifecycle-and-truthful-acceptance).
+Do not combine separate turns' publication and Slack evidence into one passing
+chain, or treat source/compatible-policy repair as native acceptance.
 Source, frozen package, installed host and actual native execution are separate
 statuses, not interchangeable proof; immutable 3.4.1 has not gained these source
 changes. New-peer native-tool discovery/enrollment must still satisfy the same
@@ -159,6 +166,12 @@ request an additional fresh test explicitly rather than disguising a retry.
 Use each input's immutable native-process receipt for current provenance; an
 older compatibility child projection may intentionally remain historical.
 
+An already-qualified peer's paused successor can preserve its single verified,
+unattempted Git slot where the common source supports it. Keep native claims
+held through the standard handoff, preserve all queue/Git-seen/baseline data, and
+let the observer coalesce a newly authorized current tip before canonical return.
+Do not manually drop or retire waiting work to satisfy a migration guard.
+
 Verify the genuine completed answer in the correct private bot/thread with
 truthful Machine/Workspace/Git repo/Root/Session/Model and real message permalink.
 Only current authenticated exact-session routes/tickets permit reply invitations.
@@ -208,6 +221,7 @@ replay. A later independent task can proceed without reopening old uncertainty.
 | `auto` is listed but account rejects it | Retain the diagnostic; qualify an applicable supported mode, no silent fallback or fake pass. |
 | First fetch cannot write Git metadata | Compare the actual writer root, Git dir/common dir and native working-directory evidence with existing permissions and literal command forms. Static allow selectors alone do not prove a working route. Preserve the terminal claim; a further acceptance attempt needs applicable authorization. |
 | Native commit exists but final answer timed out | Independently retain the real Git publication; keep completion/Slack gates incomplete and never replay it. |
+| Native answer returned but executable pin changed | Preserve the terminal withheld receipt. Review actual signature/hash/version and qualify a stable approved per-worker executable before another authorized effect; no substitute Slack post. |
 | TUI holds the original native lock | Preserve it and arrange expressly authorized graceful handoff. |
 | Root/index/image differs | Stop attach; use verified supported rebind/requalification, no DB/cache rewrite. |
 | Hook/MCP exists | Review bounded content/startup authority; presence alone is not refusal. |

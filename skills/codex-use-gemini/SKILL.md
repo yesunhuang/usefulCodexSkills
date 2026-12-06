@@ -59,17 +59,16 @@ workers: record the actual current worker image/source and process birth.
 WatchDog 3.4.1 has controlled Windows/macOS text and genuine same-UUID human
 relay qualification. That and read-only Git observation do **not** establish
 full Join Git coding. The unreleased 3.4.2 shared-source candidate reached real
-original-peer Git/tool execution on Windows and macOS. The Windows peer really
-published its own scoped checkpoint; the Mac peer's sandboxed fetch failed.
-Those initial turns rejected requested `auto` and reached the five-minute print
-deadline without final answers or completed Slack results. Later compatible
-`accept-edits` execution on Windows completed an ordinary Git summary and its
-genuine mapped Slack return, without a new file or publication. Its separately
-approved coding retest remains pending. The Mac peer's one approved retest used
-the compatible mode but still failed Git metadata access and a file read; it
-ended without publication or a completed answer and was safely paused. Neither
-peer has a full Join pass. Keep evidence from distinct turns separate: an older
-publication and a later summary's Slack return cannot form one successful chain.
+original-peer Git/tool execution on Windows and macOS. A Windows coding turn
+published its own scoped checkpoint and returned a final answer, but executable
+drift withheld its Slack result. An earlier, separate read-only summary had a
+genuine mapped Slack return. The Mac's root-corrected normal trial authored and
+committed a checkpoint locally, but command failures and a timeout prevented
+native publication and a completed answer; later operator preservation is
+separate evidence. Neither peer has a full Join pass. Keep evidence from distinct
+turns separate; publication and another turn's Slack return cannot form one
+successful chain. Versioned per-session override support in source is not native
+acceptance of that mode or a change to installed 3.4.1.
 A runbook, source edit, CI or notification is not an installed native pass. Linux packaging
 or main-monitor deployment is not Linux Gemini native relay acceptance.
 
@@ -111,6 +110,20 @@ obsolete blanket read/write/command denials override positive project rules;
 review their replacement under actual owner authority while preserving global
 settings and unrelated protections. Approve the initial safe fetch form before
 the trigger: instructions only in the unfetched tip cannot bootstrap permission.
+
+An expressly owner-approved session override may use the reviewed candidate's
+profile v3 for `toolPermission: "always-proceed"` with an explicit matching
+sandbox boolean. It requires the same original identity/policy pins and a real
+host `session_override_reviewed` receipt; earlier v1/v2 paths stay unchanged.
+Keep this within its authorized task/lifetime and restore normal policy through
+a qualified successor. Installing the skill does not grant that override or
+make unsupported installed commands accept it.
+
+Keep inventory checks outside a critical native turn, or use the product's
+no-update child environment for them. Qualify a reviewed stable per-worker CLI
+path when the normal vendor path can be updated independently. Preserve the
+executable pin after completion; a real answer withheld after drift is not
+permission to send it through a substitute bot or replay the turn.
 
 A held ordinary TUI may own the UUID FLOCK. Obtain/reuse current express owner
 permission before graceful handoff, preserve work, and prove exact process birth,
