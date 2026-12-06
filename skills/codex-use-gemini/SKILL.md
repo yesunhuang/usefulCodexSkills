@@ -65,9 +65,12 @@ drift withheld its Slack result. An earlier, separate read-only summary had a
 genuine mapped Slack return. A later Windows test stopped at a sandboxed Git
 metadata write denial. Mac trials really published their own checkpoints and
 returned final answers, but sandboxed credential denial in one and unsupported
-tool arguments in another kept their completed Slack results withheld. Later
-operator preservation of a different, partial turn remains separate evidence.
-These attempts do not establish a full Join pass. Keep evidence from distinct
+tool arguments in another kept their completed Slack results withheld. A later
+Mac test passed the full original-UUID Git/native/private-Slack chain under an
+expressly reviewed temporary always-proceed, sandbox-disabled profile; normal
+settings were then restored. That pass does not establish normal sandboxed Git
+credential access. Windows full Join acceptance remains incomplete. Operator
+preservation of a different, partial turn remains separate evidence. Keep evidence from distinct
 turns separate; publication and another turn's Slack return cannot form one
 successful chain. Versioned per-session override support in source is not native
 acceptance of that mode or a change to installed 3.4.1.

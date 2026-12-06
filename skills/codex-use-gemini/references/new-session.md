@@ -89,9 +89,12 @@ native-tool result parsing, root-explicit Git prompts and compatible policy
 successors, including explicitly reviewed v3 session overrides. Windows has a
 real coding publication/final answer withheld from Slack after executable drift;
 a later normal Windows turn failed at sandboxed Git metadata access. Mac's
-reviewed override trials achieved real native publication/final answers, but
-credential denial or unsupported tool arguments withheld Slack completion.
-Those attempts leave full Join acceptance incomplete. See the
+reviewed override trials initially withheld Slack after credential denial or
+unsupported tool arguments. A later Mac test passed the full original-peer
+Git/native/private-Slack chain under temporary reviewed always-proceed with
+terminal sandbox disabled, then restored normal settings. This qualifies that
+test profile; normal sandboxed credential access and Windows full Join remain
+unproved. See the
 [current evidence limits](../SKILL.md#one-lifecycle-and-truthful-acceptance).
 Do not combine separate turns' publication and Slack evidence into one passing
 chain, or treat source/compatible-policy repair as native acceptance.
