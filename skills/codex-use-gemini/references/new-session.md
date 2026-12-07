@@ -35,7 +35,7 @@ precedence over allow rules; a copied blanket no-tools profile cannot become a
 coding peer merely by adding project allow entries. Preserve unrelated rules
 and apply authorized changes in the peer's versioned session profile only.
 
-Where the reviewed source candidate supports native profile v3, a specific owner
+Where the installed product supports native profile v3, a specific owner
 instruction may authorize temporary per-session `always-proceed` and an explicit
 terminal-sandbox boolean. Require matching literal policy, original UUID/root/
 owner/model/executable/configuration pins and the completed host check
@@ -50,7 +50,9 @@ from another runtime, or forbid it universally because a different runtime
 rejects it. Keep approved command scope and literal native policy authoritative;
 use the vendor's documented `command`/`unsandboxed` selectors where applicable.
 A failed sandboxed command remains a failed tool even if the model returns a
-final answer. Never remove strict failure checks to obtain Slack completion.
+final answer. Keep execution verification uncertain and relay recoverable text
+with its warning through the same authorized route; delivery does not certify
+successful tool execution.
 
 Stable Hook/MCP files can be bounded and content-pinned; presence alone is not
 refusal. Review startup effects separately from tools used by the model. Do not
@@ -76,15 +78,28 @@ a precise blocker while unrelated authorized work continues.
    project's rules, then prove the real Git wake, native publication and private
    Slack return below. A returning peer does not claim twice.
 
+Verify current-user startup/recovery triggers as well as a saved action and
+actual live source/process. An enabled task without triggers does not recover
+after logoff. Use hidden Windows supervision and normal idle handoff; preserve
+queued Git, intentional ready holds and all old claims. Do not infer pre-login
+or generic reboot survival from a running worker.
+
+Treat the peer's reviewed instruction tree as part of its native authority.
+Even a skill documentation edit can change a context pin and block new input.
+Use the supported qualification successor, or restore exact previously reviewed
+bytes while retaining the draft separately. Never rewrite a grant digest or
+reuse old native acceptance for a changed instruction context. Output warnings
+do not waive pre-input ownership or permission checks.
+
 The installed 3.4.1 `agy-workspace-enable-text` recipe is explicitly strict
 non-peer text validation. It is **not the default Join runbook**, and it is never
 a Delegate enrollment. If only strict-text new launch is currently supported,
 report the Join gap and qualify the reusable native-capability path. Do not
 declare a no-tools model fully joined or create a substitute UUID to pass.
 
-The released [canonical guide](https://github.com/yesunhuang/codex-watchdog/blob/main/docs/antigravity-canonical.md)
+The released [canonical guide](https://github.com/yesunhuang/codex-watchdog/blob/v3.4.2/docs/antigravity-canonical.md)
 describes current commands; check installed help and evidence before use. The
-unreleased 3.4.2 source candidate includes capability-aware Git dispatch, bounded
+released 3.4.2 product includes capability-aware Git dispatch, bounded
 native-tool result parsing, root-explicit Git prompts and compatible policy
 successors, including explicitly reviewed v3 session overrides. Both original
 Windows and Mac peers have now passed real Git/native/private-Slack chains.
@@ -107,7 +122,7 @@ gates; no fresh full coding-onboarding pass is implied by existing-peer evidence
 ### Existing coding peer without a WatchDog binding
 
 An original native conversation can exist before WatchDog knows it. Where the
-reviewed source candidate's help includes `agy-workspace-bind-existing`, use
+installed 3.4.2+ help includes `agy-workspace-bind-existing`, use
 that **first-binding** operation with completed host qualification. Do not use
 legacy Neon-only enrollment or a strict-text bootstrap to stand in for a Carbon
 coding peer. This command is absent from frozen 3.4.1.
@@ -120,7 +135,7 @@ WatchDog binding. Use a new private control outside the Writer and an already
 authorized private Slack destination/current-user provider profile.
 
 ```text
-<python> -I -B -X utf8 <candidate>/tools/codex_watchdog.py --runtime <new-private-control> agy-workspace-bind-existing --workspace <original-writer> --conversation <original-native-uuid> --model <verified-model-id> --effort <verified-effort> --executable <approved-official-cli> --qualification-file <completed-qualification.json> --qualification-sha256 <sha256> --application-file <completed-application.json> --application-sha256 <sha256> --channel <approved-private-channel> --authorization-reference <owner-instruction> --request-id <fresh-binding-operation-uuid> --cli-version <verified-native-version>
+<watchdog-executable> --runtime <new-private-control> agy-workspace-bind-existing --workspace <original-writer> --conversation <original-native-uuid> --model <verified-model-id> --effort <verified-effort> --executable <approved-official-cli> --qualification-file <completed-qualification.json> --qualification-sha256 <sha256> --application-file <completed-application.json> --application-sha256 <sha256> --channel <approved-private-channel> --authorization-reference <owner-instruction> --request-id <fresh-binding-operation-uuid> --cli-version <verified-native-version>
 ```
 
 The selected model/effort must match qualification. The operation directly
@@ -130,19 +145,19 @@ Identical repetition reads the existing receipt; incomplete/changed/foreign
 state is preserved and refused. The first WatchDog generation is new while the
 original native UUID/role stay unchanged.
 
-Review the paused receipt, then activate with the same candidate's
+Review the paused receipt, then activate with the same product version's
 `agy-workspace-qualify-existing --activate-control` and supervise its normal
 `agy-workspace-run` worker. On Windows use hidden supervision and private logs.
 The canonical observer binds the stored ready-state SessionRoutes destination;
 there is no alternative sender or queue. Verify the actual saved/live worker
 source/process, exact route, native availability and real Git baseline before
 the coordinator's reserved trigger. Setup creates no reply invitation before
-real native completion.
+an actual returned native result.
 
 First-binding tests and a route record are not live onboarding acceptance.
 The host coordinator still proves the real Git/native/publication/Slack chain.
 If no genuine human same-UUID proof exists, leave that gate pending until the
-permitted owner voluntarily replies to the actual completed-result ticket.
+permitted owner voluntarily replies to the genuine mapped result ticket.
 Already-bound sessions continue to use the normal qualified policy successor.
 
 An already open ordinary TUI can hold the original UUID FLOCK and block a second
@@ -273,8 +288,8 @@ replay. A later independent task can proceed without reopening old uncertainty.
 | Tool prompt repeats for routine approved work | Verify supported effective approval mode and scope; report actual denial, no global bypass. |
 | `auto` is listed but account rejects it | Retain the diagnostic; qualify an applicable supported mode, no silent fallback or fake pass. |
 | First fetch cannot write Git metadata | Compare the actual writer root, Git dir/common dir and native working-directory evidence with existing permissions and literal command forms. Static allow selectors alone do not prove a working route. Preserve the terminal claim; a further acceptance attempt needs applicable authorization. |
-| Native commit exists but final answer timed out | Independently retain the real Git publication; keep completion/Slack gates incomplete and never replay it. |
-| Native answer returned but executable pin changed | Preserve the terminal withheld receipt. Review actual signature/hash/version and qualify a stable approved per-worker executable before another authorized effect; no substitute Slack post. |
+| Native commit exists but final answer timed out | Independently retain the Git publication. Relay recoverable partial output with a warning, report delivery separately from native completion and preserve terminal claims without replay. |
+| Native answer returned but executable pin changed | Preserve terminal native uncertainty. Deliver recoverable output with a post-IO drift warning if recipient authority remains valid. Review signature/hash/version and qualify a stable approved executable before another native effect; no substitute sender or native replay. |
 | One runtime rejects a tool field used by another | Follow the actual declared schema and retain the failed turn. Correct shared guidance without a universal field ban or a relaxed result parser. |
 | TUI holds the original native lock | Preserve it and arrange expressly authorized graceful handoff. |
 | Root/index/image differs | Stop attach; use verified supported rebind/requalification, no DB/cache rewrite. |

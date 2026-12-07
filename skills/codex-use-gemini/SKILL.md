@@ -12,14 +12,14 @@ authorize external actions. Reuse applicable authorization already given.
 | Mode | Ownership and workflow |
 |---|---|
 | **Delegate** | Gemini performs an upstream Codex-owned bounded task and returns only to that Codex. No Gemini WatchDog role, monitor, Git observer, Slack route/ticket or managed-worker enrollment. Authorized tasks may use scoped native tools. See [Delegate](references/delegation.md). |
-| **Join** | Gemini is an independent project peer with its own AGENTS role, native session and approved project file/shell/Git/MCP/build authority. Use the [Join runbook](references/new-session.md) and live project rules. WatchDog provides one canonical Git observation -> same-UUID native wake -> completion -> private Slack lifecycle. |
+| **Join** | Gemini is an independent project peer with its own AGENTS role, native session and approved project file/shell/Git/MCP/build authority. Use the [Join runbook](references/new-session.md) and live project rules. WatchDog provides one canonical Git observation -> same-UUID native wake -> native result -> private Slack lifecycle. |
 
 An existing peer resumes its exact UUID and role. Do not reclassify it as a
 Delegate, create another session or replace its actual permissions with no-tools.
 The sibling [codex-with-watchdog](../codex-with-watchdog/SKILL.md) covers Git role
 coordination; a role claim and operational enrollment are separate evidence.
 
-An existing coding peer with no WatchDog binding needs the reviewed candidate's
+An existing coding peer with no WatchDog binding needs WatchDog 3.4.2+'s
 [zero-turn first-binding path](references/new-session.md#existing-coding-peer-without-a-watchdog-binding),
 where supported. It retains the original native identity and qualified policy;
 legacy Neon enrollment and a strict-text bootstrap are not substitutes. The
@@ -64,7 +64,7 @@ workers: record the actual current worker image/source and process birth.
 
 WatchDog 3.4.1 has controlled Windows/macOS text and genuine same-UUID human
 relay qualification. That and read-only Git observation do **not** establish
-full Join Git coding. The unreleased 3.4.2 shared-source candidate now has real
+full Join Git coding. Released [3.4.2](https://github.com/yesunhuang/codex-watchdog/releases/tag/v3.4.2) includes the shared pipeline with real
 existing-peer Git/native/private-Slack acceptance on Windows and macOS, each
 through its original UUID/model and canonical FIFO/route. Windows passed under
 qualified profile2 accept-edits/request-review with the terminal sandbox enabled
@@ -105,8 +105,28 @@ expiry; closed/evicted parents remain retired.
 Verify actual native model/session/cwd/policy/current-turn/tool events and
 completion. Exit zero, `SUCCESS`, requested model or queued ACK alone is not
 proof. Permission errors and print-timeout diagnostics override superficial
-success. Inspect returned code and relevant tests before acceptance. Keep raw
+success for execution verification. They do not silence an otherwise authorized
+result notification. Inspect returned code and relevant tests before acceptance. Keep raw
 captures and live identifiers private; portable examples use placeholders.
+
+Execution verification and provider delivery are separate. On a compatible
+warning-enabled worker, recoverable uncertain/partial output uses the same exact
+authorized route with **UNVERIFIED / PARTIAL — native run not confirmed complete**
+and grounded reasons. Prefer actual assistant text; otherwise label safe tool
+progress as progress, or send a truthful missing-text notice. Stderr, timeout,
+failed tools, missing final/effort evidence and post-IO execution-context drift
+lower confidence rather than veto delivery. This does not certify task success
+or change native permissions. Keep wrong/missing recipients, foreign sessions,
+credential privacy, current custody and durable at-most-once claims enforced.
+An authorized human rebind, not the initial consent channel, selects the current
+exact-session destination; provider/principal identities remain sealed.
+
+Only explicitly selected eligible retained results use the installed
+`agy-headless-notify-failure --seq <sequence>` command. It shares the live
+publisher and never invokes native work. An already attempted provider claim
+remains terminal; do not change identity, resend, or backfill history to obtain
+another receipt. Verify actual Slack message ID, sender, destination and full
+redacted text separately from the native outcome.
 
 Some vendor tool events project the command line without optional argument
 fields. Distinguish directly captured parameters, the peer's reported execution
@@ -122,7 +142,7 @@ review their replacement under actual owner authority while preserving global
 settings and unrelated protections. Approve the initial safe fetch form before
 the trigger: instructions only in the unfetched tip cannot bootstrap permission.
 
-An expressly owner-approved session override may use the reviewed candidate's
+An expressly owner-approved session override may use the compatible product's
 profile v3 for `toolPermission: "always-proceed"` with an explicit matching
 sandbox boolean. It requires the same original identity/policy pins and a real
 host `session_override_reviewed` receipt; earlier v1/v2 paths stay unchanged.
@@ -135,9 +155,10 @@ one interface or version may be rejected by another; do not invent fields or
 apply a platform-wide prohibition to a supported field. Session approval mode
 alone does not prove a command runs outside its sandbox. Qualify documented
 `command`/`unsandboxed` rules for the existing approved command scope when needed,
-and verify real exit codes. Preserve strict rejection of failed tool calls.
+and verify real exit codes. Preserve failed-tool outcomes in execution
+verification while relaying recoverable output with its warning.
 
-The source candidate's Windows Git guidance applies only to already-qualified
+The product's Windows Git guidance applies only to already-qualified
 Git peers with `run_command`. If that runtime declares `BypassSandbox`, select
 the permitted route before a known sandboxed Git metadata/network denial; the
 pinned literal policy still enforces command scope and ask/deny priority.
@@ -146,8 +167,9 @@ Other platforms retain their own tool declarations and execution routes.
 Keep inventory checks outside a critical native turn, or use the product's
 no-update child environment for them. Qualify a reviewed stable per-worker CLI
 path when the normal vendor path can be updated independently. Preserve the
-executable pin after completion; a real answer withheld after drift is not
-permission to send it through a substitute bot or replay the turn.
+executable pin for subsequent execution. Post-IO drift is a warning when the
+current result's recipient authority remains valid; it never authorizes a
+substitute bot, another destination or native replay.
 
 A held ordinary TUI may own the UUID FLOCK. Obtain/reuse current express owner
 permission before graceful handoff, preserve work, and prove exact process birth,
@@ -156,3 +178,11 @@ Arbitrary TUI startup does not transparently capture complete output. Headless
 completion is not original VS Code GUI attachment/Stop. Verify real supervision;
 do not infer logoff/reboot/pre-login survival. A required user decision belongs
 explicitly in the final handoff; continue unrelated authorized work.
+
+Existing-peer profiles can opt into a versioned, hash-pinned
+[turn budget](https://github.com/yesunhuang/codex-watchdog/blob/v3.4.2/docs/antigravity-join-turn-budget.md)
+of 300–7200 seconds and up to 1 MiB of current-turn output. Ordinary defaults
+remain unchanged. Finish real work at a safe checkpoint within that native
+deadline; a project's longer time budget does not extend it. Keep capture off
+outside a bounded authorized diagnostic/acceptance run, and restore it only at
+a safe idle handoff without interrupting science.
