@@ -14,6 +14,7 @@ Each skill lives in `skills/<name>/`, with its entry point in `SKILL.md`. Skills
 | [`overleaf-git-sync`](skills/overleaf-git-sync/SKILL.md) | Synchronizes a LaTeX manuscript **subdirectory** in a Git monorepo with an Overleaf Git project. Includes a PowerShell bridge and optional GitHub Actions workflow, with pull-first conflict handling and no force-push. | In-house workflow |
 | [`anti-defensive-writing`](skills/anti-defensive-writing/SKILL.md) | Revises prose to remove unnecessary disclaimers, hedging, and defensive framing without erasing genuine methodological or factual limitations. | Third-party, excerpted/adapted |
 | [`humanizer`](skills/humanizer/SKILL.md) | Spots formulaic AI-writing patterns and rewrites prose more naturally while preserving meaning and facts. The bundled copy includes the upstream plugin/validation files. | Third-party, bundled upstream snapshot |
+| [`ponytail`](skills/ponytail/SKILL.md) | Guides coding agents toward the smallest complete change using existing code, the standard library, and platform features. | Third-party, standalone upstream skill |
 
 ## Installation and use
 
@@ -34,6 +35,7 @@ We are grateful to the authors of the third-party skills included here:
 
 - **[Humanizer](https://github.com/blader/humanizer)** — by **Siqi Chen (`@blader`)**, distributed under the **MIT License**. The copy in `skills/humanizer/` is a bundled snapshot (declared version 3.0.0), not a live mirror; its original copyright and license notice are preserved in [`skills/humanizer/LICENSE`](skills/humanizer/LICENSE). Humanizer also credits Wikipedia's [“Signs of AI writing”](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) as a source for its pattern taxonomy.
 - **[Anti-Defensive Writing](https://github.com/Kiterlin/anti-defensive-writing)** — credited to **Kiterlin and contributors**, under the **MIT License**. The version in `skills/anti-defensive-writing/` is a shortened excerpt/adaptation of the upstream skill; its copyright and permission notice are preserved in [`skills/anti-defensive-writing/LICENSE`](skills/anti-defensive-writing/LICENSE).
+- **[Ponytail](https://github.com/DietrichGebert/ponytail)** by **Dietrich Gebert**, under the **MIT License**. Includes the [standalone skill](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/skills/ponytail/SKILL.md) and its [license notice](skills/ponytail/LICENSE). The upstream plugin provides lifecycle hooks and companion skills.
 
 The other skills in this catalog were assembled for our workflows; the WatchDog-related skill is based on our own [Codex WatchDog](https://github.com/yesunhuang/codex-watchdog) development practices. Mention of Overleaf, GitHub, Claude, Codex, or WatchDog does not imply sponsorship or endorsement by their vendors or the authors of third-party projects.
 
